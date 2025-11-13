@@ -1,0 +1,7 @@
+Vehicle Analysis Summary
+======================
+
+Total vehicles analyzed: 50000
+Fraudulent vehicles: 0
+Genuine vehicles: 7494
+Borderline cases: 42506
